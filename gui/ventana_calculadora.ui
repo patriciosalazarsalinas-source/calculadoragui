@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>Dialog</class>
+ <widget class="QDialog" name="Dialog">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>397</width>
+    <height>278</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Calculadora</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">/* Estilo general para el Diálogo */
+QDialog {
+    background-color: #F5F7FA; /* Gris muy claro y profesional */
+    font-family: &quot;Segoe UI&quot;, &quot;Roboto&quot;, &quot;Helvetica&quot;;
+    font-size: 14px;
+}
+
+/* Estilo para los Labels */
+QLabel {
+    color: #334155; /* Gris azulado oscuro para mejor legibilidad */
+    font-weight: 500;
+    margin-bottom: 2px;
+}
+QLabel #label_resultado{
+    color: #334155; /* Gris azulado oscuro para mejor legibilidad */
+    font-weight: 500;
+    margin-bottom: 2px;
+	font-size: 48pt;
+
+}
+
+/* Estilo para los Campos de Texto (LineEdit) */
+QLineEdit {
+    background-color: #FFFFFF;
+    border: 1px solid #CBD5E1;
+    border-radius: 6px;
+    padding: 8px 12px;
+    color: #1E293B;
+    selection-background-color: #3B82F6;
+}
+
+QLineEdit:focus {
+    border: 2px solid #3B82F6; /* Azul vibrante al estar activo */
+    background-color: #F8FAFC;
+}
+
+/* Estilo para los Botones (PushButtons) */
+QPushButton {
+    background-color: #3B82F6;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 10px 20px;
+    font-weight: bold;
+}
+
+QPushButton:hover {
+    background-color: #2563EB; /* Un azul un poco más oscuro al pasar el mouse */
+}
+
+QPushButton:pressed {
+    background-color: #1D4ED8;
+}
+
+/* Estilo secundario (opcional, para botones de &quot;Cancelar&quot;) */
+QPushButton#btnCancelar {
+    background-color: #E2E8F0;
+    color: #475569;
+}
+
+QPushButton#btnCancelar:hover {
+    background-color: #CBD5E1;
+}</string>
+  </property>
+  <widget class="QWidget" name="">
+   <property name="geometry">
+    <rect>
+     <x>30</x>
+     <y>40</y>
+     <width>321</width>
+     <height>202</height>
+    </rect>
+   </property>
+   <layout class="QVBoxLayout" name="verticalLayout">
+    <item>
+     <layout class="QGridLayout" name="gridLayout">
+      <item row="0" column="0">
+       <widget class="QLabel" name="label">
+        <property name="text">
+         <string>Numero 1</string>
+        </property>
+       </widget>
+      </item>
+      <item row="0" column="1">
+       <widget class="QLineEdit" name="edit_numero1"/>
+      </item>
+      <item row="1" column="0">
+       <widget class="QLabel" name="label_2">
+        <property name="text">
+         <string>Numero 2</string>
+        </property>
+       </widget>
+      </item>
+      <item row="1" column="1">
+       <widget class="QLineEdit" name="edit_numero2"/>
+      </item>
+     </layout>
+    </item>
+    <item>
+     <widget class="QPushButton" name="boton_sumar">
+      <property name="text">
+       <string>sumar</string>
+      </property>
+     </widget>
+    </item>
+    <item>
+     <widget class="QLabel" name="label_resultado">
+      <property name="font">
+       <font>
+        <weight>62</weight>
+        <bold>true</bold>
+       </font>
+      </property>
+      <property name="text">
+       <string>0</string>
+      </property>
+      <property name="alignment">
+       <set>Qt::AlignCenter</set>
+      </property>
+     </widget>
+    </item>
+   </layout>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
